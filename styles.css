@@ -884,3 +884,4 @@ em { font-style: italic; }
   .about__big .word { opacity: 1; }
   html { scroll-behavior: auto; }
 }
+.project__visual--d { background: radial-gradient(120% 120% at 100% 100%, #cdeff3, #2fb5c4 40%, #0e5c6b); }

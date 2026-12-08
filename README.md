@@ -1,6 +1,6 @@
 # Sumit Patanwal — Portfolio
 
-Personal portfolio site: frontend & AI-augmented engineer (React Native, React.js, fintech).
+Personal portfolio site: Frontend & AI Engineer (AI agents, MCP, React Native, React.js, fintech).
 
 Plain HTML/CSS/JS — no build step. Animations use [GSAP](https://gsap.com) and smooth scrolling uses [Lenis](https://lenis.darkroom.engineering), both loaded from a CDN.
 
