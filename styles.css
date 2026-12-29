@@ -885,3 +885,36 @@ em { font-style: italic; }
   html { scroll-behavior: auto; }
 }
 .project__visual--d { background: radial-gradient(120% 120% at 100% 100%, #cdeff3, #2fb5c4 40%, #0e5c6b); }
+
+/* ---------- Work groups & project details ---------- */
+.work-group { margin-bottom: clamp(32px, 5vw, 56px); padding-top: 24px; border-top: 1px solid var(--line); }
+.projects + .work-group { margin-top: clamp(80px, 11vw, 144px); }
+.work-group h3 { margin: 0 0 6px; font: 400 clamp(26px, 2.8vw, 34px)/1.15 var(--serif); }
+.work-group p { margin: 0; color: var(--ink-2); }
+.project > * { min-width: 0; }
+.project__meta { line-height: 1.35; }
+.project__meta .dot { display: inline-block; margin-right: 6px; }
+.project__spec { margin: 24px 0 0; border-top: 1px solid var(--line); }
+.project__spec > div {
+  display: grid; grid-template-columns: 92px 1fr; gap: 16px;
+  padding: 9px 0; border-bottom: 1px solid var(--line);
+  font-size: 14px; line-height: 1.5;
+}
+.project__spec dt { font: 500 11px/1.9 var(--mono); text-transform: uppercase; letter-spacing: .06em; color: var(--ink-2); }
+.project__spec dd { margin: 0; }
+.project__links { flex-wrap: wrap; gap: 14px 24px; }
+.mock-browser__shot { display: block; width: 100%; height: 90%; object-fit: cover; object-position: top; }
+.mock-term__body .warn { color: #fbbf24; }
+.mock-phones { display: flex; justify-content: center; gap: 7%; width: 100%; will-change: transform; }
+.mock-phones .mock-phone { width: 28%; aspect-ratio: 9 / 19.5; padding: 5px; border-radius: 24px; }
+.mock-phones .mock-phone:first-child { transform: translateY(5%); }
+.mock-phones .mock-phone:last-child { transform: translateY(-3%); }
+.mock-phones img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: bottom; border-radius: 19px; }
+.project__visual--e { background: radial-gradient(120% 120% at 0% 0%, #b3e8fb, #0093d0 40%, #002e6e); }
+.project__visual--f { background: radial-gradient(120% 120% at 100% 0%, #d8ebe2, #3f8f7f 40%, #034f46); }
+.project__visual--g { background: radial-gradient(120% 120% at 0% 100%, #ffe6a8, #f0a02e 40%, #8a4b08); }
+.project__visual--h { background: radial-gradient(120% 120% at 100% 100%, #ffd0d4, #d9485a 40%, #6e1423); }
+@media (max-width: 560px) {
+  .mock-phones .mock-phone { padding: 3px; border-radius: 15px; }
+  .mock-phones img { border-radius: 12px; }
+}
